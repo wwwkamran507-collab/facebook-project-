@@ -1,0 +1,173 @@
+/* 1. Global Reset & Variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --fb-blue: #1877f2;
+    --fb-bg: #f0f2f5;
+    --fb-white: #ffffff;
+    --fb-gray-bg: #e4e6eb;
+    --fb-gray-text: #65676b;
+    --fb-hover: #f2f2f2;
+}
+
+body {
+    background-color: white;
+ 
+}
+
+/* 2. Navigation Bar Layout */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--fb-white);
+    padding: 0 16px;
+    height: 56px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+/* 3. Navigation Left Section */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+}
+
+.logo img {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: var(--fb-gray-bg);
+    padding: 10px 12px;
+    border-radius: 50px;
+    height: 40px;
+    max-width: 240px;
+    width: 100%;
+}
+
+.search-box i {
+    color: var(--fb-gray-text);
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 15px;
+    width: 100%;
+    color: #050505;
+}
+
+/* 4. Navigation Center Section */
+.nav-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 2;
+    height: 100%;
+    max-width: 600px;
+}
+
+.nav-center i, 
+.nav-center a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    height: 100%;
+    color: var(--fb-gray-text);
+    font-size: 24px;
+    text-decoration: none;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s ease;
+}
+
+/* Active and Hover States for Center Icons */
+.nav-center i.fa-house {
+    color: var(--fb-blue);
+    border-bottom: 3px solid var(--fb-blue);
+}
+
+.nav-center a:hover i {
+    color: var(--fb-blue);
+}
+
+.nav-center i:hover:not(.fa-house) {
+    background-color: var(--fb-hover);
+    border-radius: 8px;
+    height: 85%;
+}
+
+/* 5. Navigation Right Section */
+.nav-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    flex: 1;
+}
+
+.nav-right i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--fb-gray-bg);
+    color: #050505;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.nav-right i:hover {
+    background-color: #d8dadf;
+}
+
+.nav-right img {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+    margin-left: 4px;
+}
+
+/* 6. Responsive Design (Mobile Friendly) */
+@media (max-width: 768px) {
+    .search-box {
+        width: 40px;
+        padding: 0;
+        justify-content: center;
+    }
+    .search-box input {
+        display: none;
+    }
+    .search-box i {
+        margin-right: 0;
+    }
+    .nav-center {
+        display: none; /* Mobile par center tabs hide ho jayenge jaise FB app me hota hai */
+    }
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register page</title>
+    <link rel="stylesheet" href="../styles/register.css">
+</head>
+
+<body>
+    <div class="container">
+        <!header section logo heading para-->
+            <div class="header-section">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkERwSiEnfL4B54W36t_hxIDpT9lgRbkBpRRRism_Fghwlcyl_ytbyWEj4nf6PHk2CY6Hv9N9R6hOZ8rIi5FlMAP_3OEGoWsA&s&ec=121644719"
+                    height="40px" alt="">
+                <h2>Get started on Facebook</h2>
+                <p>Create an account to connect with friends, family and communities of people who share your interests.
+                </p>
+            </div>
+            <!--input-names-->
+            <div class="input-names">
+                <p>Name</p>
+            </div>
+            <div class="input-box">
+                <div><input value="Tatheer" type="text" placeholder="Enter your First Name" id="firstname"></div>
+                <div><input value="fatima" type="text" placeholder="Enter your Sur Name" id="surname"></div>
+            </div>
+            <p id="name-para">What's your name?</p>
+            <!--date of birth section-->
+            <div class="dob-section">
+                <h2> Date of birth</h2>
+            </div>
+            <div class="dropdown">
+                <form>
+                    <!-- Day Selection -->
+                    <select name="day" id="day">
+                        <option value="">Day</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                        <option value="11">11</option>
+                        <option value="12">12</option>
+                        <option value="13">13</option>
+                        <option value="14">14</option>
+                        <option value="15">15</option>
+                        <option value="16">16</option>
+                        <option value="17">17</option>
+                        <option value="18">18</option>
+                        <option value="19">19</option>
+                        <option value="20">20</option>
+                        <option value="21">21</option>
+                        <option value="22">22</option>
+                        <option value="23">23</option>
+                        <!-- Add more days up to 31 -->
+                    </select>
+
+                    <!-- Month Selection -->
+                    <select name="month" id="month">
+                        <option value="">Month</option>
+                        <option value="1">January</option>
+                        <option value="2">February</option>
+                        <option value="2">March</option>
+                        <option value="2">April</option>
+                        <option value="2">May</option>
+                        <option value="2">June</option>
+                        <option value="2">July</option>
+                        <option value="2">August</option>
+                        <option value="2">September</option>
+                        <option value="2">Octuber</option>
+                        <option value="2">November</option>
+                        <option value="2">December</option>
+
+                        <!-- Add more months -->
+                    </select>
+
+                    <!-- Year Selection -->
+                    <select name="year" id="year">
+                        <option value="">Year</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                        <option value="2021">2021</option>
+                        <option value="2020">2020</option>
+                        <option value="2019">2019</option>
+                        <option value="2018">2018</option>
+                    </select>
+                </form>
+            </div>
+            <!--gender-section-->
+            <div class="gender">
+                <h2> Gender</h2>
+            </div>
+            <!--gender-dropdown-->
+            <div class="gender-dropdown">
+                <select name="gender-dropdown" id="gender">
+                    <option value="">select your gender</option>
+                    <option value="1">Male</option>
+                    <option value="2">Female</option>
+                    <option value="2">Other</option>
+                </select>
+            </div>
+            <!--E-mail adress-->
+            <div class=" E-mail address">
+                <h2>Mobile number or E-mail address</h2>
+
+                <div class="input-box">
+                    <input type="text" placeholder="Enter your E-mail or Mobile number" id="Email  ">
+
+                </div>
+                <p id="name-para">You may receive notifications from us <a
+                        href="https://www.facebook.com/help/297947214257999/?helpref=uf_share""">Learn why we ask for
+                        your contacts</a> </p>
+                <!--Password-->
+                <div class="password">
+                    <h2>Password</h2>
+
+                    <div class="input-box">
+                        <input type="text" placeholder="Password" id="password">
+
+                    </div>
+                    <p id="name-para">People who use our service may have uploaded your contact information to Facebook.
+                        <a href="https://www.facebook.com/help/637205020878504">Learn more</a>
+                    </p>
+                    <p id="name-para">By tapping Submit, you agree to create an account and to Facebook's <a
+                            href="https://www.facebook.com/terms.php">Term's,</a><a
+                            href="https://www.facebook.com/privacy/policy/?entry_point=data_policy_redirect&entry=0">Privacy
+                            policy</a>and <a
+                            href="https://www.facebook.com/privacy/policies/cookies/?entry_point=cookie_policy_redirect&entry=0">Cookies
+                            policy</a></p>
+                    <p id="name-para">The <a
+                            href="https://www.facebook.com/privacy/policy/?entry_point=data_policy_redirect&entry=0">privacy
+                            policy</a>describes the ways we can use the information we collect when you create an
+                        account. For example, we use this information to provide, personalise and improve our products,
+                        including ads.</p>
+                    <div class="btnbox">
+                        <button id="submit">Submit</button>
+                        <a href="../pages/login.html"> <button id="already-account">Already have an account</button>
+                    </div>
+                </div>
+
+                <script src="register.js"></script>
+</body>
+
+</html>
